@@ -9,7 +9,7 @@ struct Horoscope {
         return UIImage(named: "horoscope-icons/\(id)-icon")!
     }
     
-    static let getAll: [Horoscope] = [
+    static private let List: [Horoscope] = [
         Horoscope(id: "aries", name: "Aries", date: "21 March - 19 April"),
         Horoscope(id: "taurus", name: "Taurus", date: "20 April - 20 May"),
         Horoscope(id: "gemini", name: "Gemini", date: "21 May - 20 June"),
@@ -24,4 +24,7 @@ struct Horoscope {
         Horoscope(id: "pisces", name: "Pisces", date: "19 February - 20 March"),
         
     ]
+    static func getAll() -> [Horoscope] {
+        return List
+    }
 }
